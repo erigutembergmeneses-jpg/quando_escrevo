@@ -601,38 +601,49 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
     </div>
   </section>
 
-  <!-- ===== O LIVRO ===== -->
+   <!-- O LIVRO -->
   <section id="livro" class="section">
     <div class="section-head">
       <p class="kicker">§ 01 — Apresentação</p>
       <h2>O Livro</h2>
-      <p><em>Quando Escrevo</em> não é uma biografia nem uma autobiografia. É um <strong>estudo crítico da escrita</strong> de Erigutemberg Meneses, que reconhece três regimes formais — a contenção do soneto clássico, a contaminação do sonetilho/cordilho e a dispersão do verso livre — e uma quarta dimensão, ligada à circulação dos poemas entre línguas e meios de expressão.</p>
     </div>
+    
+    <!-- Novo layout com a capa do livro -->
+    <div style="display: grid; grid-template-columns: 300px 1fr; gap: 3rem; align-items: start; margin-bottom: 3rem;">
+      
+      <!-- Imagem da Capa -->
+      <div>
+        <img src="assets/capa-livro.jpg" alt="Capa do livro Quando Escrevo" style="width: 100%; border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid var(--border);">
+        <p style="text-align: center; font-size: 0.85rem; color: var(--text-muted); margin-top: 1rem; font-style: italic;">Capa oficial — Blumenau, 2026</p>
+      </div>
 
-    <p>A tese central: a poética de Meneses opera em três regimes formais complementares. A dimensão translinguística e transmidiática não substitui as formas anteriores — prolonga suas possibilidades de existência e recepção.</p>
-
-    <p>O volume expõe os textos antes de comentá-los. Cada antologia traz o poema integral, com fonte e data, seguido de nota crítica. A antologia se divide em três partes:</p>
-
+      <!-- Texto de Apresentação -->
+      <div>
+        <p><em>Quando Escrevo</em> não é uma biografia. É um <strong>estudo crítico da escrita</strong> que reconhece três regimes formais: a contenção do soneto clássico, a contaminação do sonetilho/cordilho e a dispersão do verso livre.</p>
+        <p>A tese central: a poética de Meneses opera em três regimes formais complementares. A dimensão translinguística e transmidiática não substitui as formas anteriores — prolonga suas possibilidades de existência e recepção.</p>
+        <p>O volume expõe os textos antes de comentá-los. Cada antologia traz o poema integral, com fonte e data, seguido de nota crítica.</p>
+      </div>
+    </div>
+    
     <div class="regimes">
+      <!-- ... (os 3 cartões de regime continuam aqui) ... -->
       <article class="regime-card">
         <span class="tag">Parte A</span>
         <h3>Sonetos</h3>
-        <p>Os 16 sonetos do núcleo original, com leitura cerrada, métrica, esquema de rima e volta obrigatória.</p>
-        <p class="works">Portas da Solidão · Muitas Almas · Há Sempre Uma Mulher</p>
+        <p>Os 16 sonetos do núcleo original, com leitura cerrada, métrica e esquema de rima.</p>
       </article>
       <article class="regime-card">
         <span class="tag">Parte B</span>
         <h3>Sonetilhos & Cordilhos</h3>
-        <p>Uma seleção de <em>Raptos Líricos — Sonetos</em> (2005). Fusão de cordel com sonetilho, em redondilha maior, estrofes em bloco único, rima consonante.</p>
-        <p class="works">Raptos Líricos — Sonetos (Nova Letra, 2005, 128 p.)</p>
+        <p>Seleção de <em>Raptos Líricos</em> (2005). Fusão de cordel com sonetilho, em redondilha maior.</p>
       </article>
       <article class="regime-card">
         <span class="tag">Parte C</span>
         <h3>Verso Livre</h3>
-        <p>Quatro poemas representativos de <em>Rotas de Outono</em> (2020), com índice comentado do restante em apêndice.</p>
-        <p class="works">Rotas de Outono — antologia poética (Clube de Autores, 2020, 165 p.)</p>
+        <p>Quatro poemas representativos de <em>Rotas de Outono</em> (2020), com índice comentado em apêndice.</p>
       </article>
     </div>
+  </section>
   </section>
 
   <!-- ===== TRÊS REGIMES ===== -->
