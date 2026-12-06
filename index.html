@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Quando Escrevo — estudo crítico e antologia da obra poética de Erigutemberg Meneses. Acervo digital: poemas, sonetos, sonetilhos, cordilhos, verso livre e Sonetos em Bossa Nova.">
+<meta name="author" content="Erigutemberg Meneses">
+<meta name="theme-color" content="#1c1c1c">
+<title>Quando Escrevo — Erigutemberg Meneses | Acervo Digital</title>
+
+<style>
+/* ============================================
+   QUANDO ESCREVO — Acervo Digital
+   Design: papel, tinta, lua, bronze
+   ============================================ */
+
+:root {
+  --paper: #faf7f0;
+  --paper-deep: #f2ecdf;
+  --ink: #1c1c1c;
+  --ink-soft: #3a3a3a;
+  --muted: #6b6456;
+  --bronze: #8b5e3c;
+  --bronze-soft: #b08a63;
+  --moon: #e9e3d6;
+  --rule: #d9d1c0;
+  --shadow: 0 2px 12px rgba(28, 28, 28, 0.08);
+  --shadow-lg: 0 8px 32px rgba(28, 28, 28, 0.12);
+  --serif: "Cormorant Garamond", "EB Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --mono: "SF Mono", Consolas, "Courier New", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+body {
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--paper);
+  background-image:
+    radial-gradient(ellipse at top, rgba(233, 227, 214, 0.5) 0%, transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(233, 227, 214, 0.3) 0%, transparent 60%);
+  background-attachment: fixed;
+}
+
+/* ===== Tipografia ===== */
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; line-height: 1.2; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 1rem; }
+h3 { font-size: 1.4rem; margin-bottom: 0.6rem; color: var(--ink-soft); }
+h4 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--bronze); margin-bottom: 0.8rem; }
+p { margin-bottom: 1rem; }
+a { color: var(--bronze); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+a:hover { border-bottom-color: var(--bronze); }
+em, i { font-style: italic; }
+
+/* ===== Cabeçalho fixo ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 247, 240, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--rule);
+}
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.brand {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  border: none;
+}
+.brand:hover { border: none; color: var(--bronze); }
+.brand small {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 400;
+}
+.nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+.nav a {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+  border: none;
+  padding: 0.25rem 0;
+  position: relative;
+}
+.nav a:hover, .nav a.active { color: var(--bronze); border: none; }
+.nav a.active::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -2px;
+  height: 1px;
+  background: var(--bronze);
+}
+.menu-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--ink); }
+
+/* ===== Hero ===== */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 5rem 1.5rem 4rem;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -40%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(233, 227, 214, 0.9) 0%, transparent 70%);
+  z-index: -1;
+  pointer-events: none;
+}
+.hero .moon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 2rem;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 35%, #f5f0e3 0%, #ddd4c0 45%, #a89878 100%);
+  box-shadow:
+    inset -12px -12px 28px rgba(60, 50, 30, 0.35),
+    inset 8px 8px 18px rgba(255, 250, 235, 0.6),
+    0 0 60px rgba(233, 227, 214, 0.6);
+  position: relative;
+}
+.hero .moon::after {
+  content: "";
+  position: absolute;
+  top: 30%; left: 25%;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: rgba(150, 130, 95, 0.4);
+  box-shadow: 30px 20px 0 -4px rgba(150, 130, 95, 0.35),
+              10px 45px 0 -6px rgba(150, 130, 95, 0.3),
+              -20px 30px 0 -8px rgba(150, 130, 95, 0.25);
+}
+.hero .eyebrow {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-bottom: 1rem;
+}
+.hero h1 { margin-bottom: 1rem; }
+.hero .lede {
+  font-size: 1.15rem;
+  color: var(--muted);
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  font-style: italic;
+}
+.hero .meta {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hero .cta-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem; }
+
+/* ===== Botões ===== */
+.btn {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1.6rem;
+  border: 1px solid var(--bronze);
+  color: var(--bronze);
+  background: transparent;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+.btn:hover { background: var(--bronze); color: var(--paper); border-bottom-color: var(--bronze); }
+.btn.solid { background: var(--bronze); color: var(--paper); }
+.btn.solid:hover { background: #6f4a2e; border-color: #6f4a2e; }
+
+/* ===== Layout de seções ===== */
+main { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+.section { padding: 4rem 0 2rem; border-top: 1px solid var(--rule); }
+.section:first-of-type { border-top: none; }
+.section-head { margin-bottom: 2.5rem; max-width: 780px; }
+.section-head .kicker {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-bottom: 0.8rem;
+}
+.section-head p { color: var(--ink-soft); font-size: 1.05rem; }
+
+/* ===== Grid de regimes ===== */
+.regimes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.regime-card {
+  background: var(--paper-deep);
+  padding: 2rem 1.8rem;
+  border-left: 3px solid var(--bronze);
+  border-radius: 2px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.regime-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.regime-card h3 { color: var(--ink); font-size: 1.5rem; }
+.regime-card .tag {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-bottom: 0.6rem;
+}
+.regime-card p { font-size: 0.98rem; color: var(--ink-soft); margin-bottom: 1rem; }
+.regime-card .works { font-size: 0.85rem; font-style: italic; color: var(--muted); }
+
+/* ===== Filtros de poemas ===== */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0 2rem;
+  font-family: var(--sans);
+}
+.filter-btn {
+  font-size: 0.82rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.2s;
+  letter-spacing: 0.03em;
+}
+.filter-btn:hover { border-color: var(--bronze); color: var(--bronze); }
+.filter-btn.active { background: var(--bronze); color: var(--paper); border-color: var(--bronze); }
+
+/* ===== Cartão de poema ===== */
+.poem-list { display: grid; gap: 2rem; }
+.poem-card {
+  background: #fffdf8;
+  border: 1px solid var(--rule);
+  padding: 2.2rem 2.4rem;
+  border-radius: 2px;
+  position: relative;
+  transition: box-shadow 0.25s;
+}
+.poem-card:hover { box-shadow: var(--shadow); }
+.poem-card .poem-id {
+  position: absolute;
+  top: 1rem;
+  right: 1.4rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+.poem-card .poem-regime {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-bottom: 0.5rem;
+}
+.poem-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0.3rem;
+  color: var(--ink);
+}
+.poem-card .poem-source {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+.poem-card .poem-body {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  white-space: pre-line;
+  color: var(--ink-soft);
+  padding-left: 1rem;
+  border-left: 1px solid var(--rule);
+}
+.poem-card .poem-note {
+  margin-top: 1.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--rule);
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.poem-card .poem-note strong {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Bloco "não localizado" ===== */
+.pending {
+  background: linear-gradient(135deg, #faf6ed 0%, #f2ecdf 100%);
+  border: 1px dashed var(--bronze-soft);
+  padding: 1.8rem 2rem;
+  border-radius: 2px;
+  color: var(--ink-soft);
+  font-style: italic;
+  text-align: center;
+  font-size: 0.98rem;
+}
+.pending .tag-status {
+  display: inline-block;
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-bottom: 0.6rem;
+}
+
+/* ===== Cartões de música ===== */
+.music-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.music-card {
+  background: var(--paper-deep);
+  padding: 1.4rem 1.5rem;
+  border-radius: 2px;
+  border-top: 2px solid var(--bronze);
+}
+.music-card .track-num {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.music-card h4 {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  text-transform: none;
+  letter-spacing: 0;
+  margin: 0.3rem 0 0.4rem;
+}
+.music-card .en { font-size: 0.85rem; font-style: italic; color: var(--muted); }
+
+/* ===== Biografia ===== */
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  align-items: start;
+}
+.bio-aside {
+  background: var(--paper-deep);
+  padding: 2rem;
+  border-radius: 2px;
+  border-top: 3px solid var(--bronze);
+}
+.bio-aside h4 { color: var(--bronze); }
+.bio-aside ul { list-style: none; font-size: 0.95rem; }
+.bio-aside li { padding: 0.4rem 0; border-bottom: 1px solid var(--rule); color: var(--ink-soft); }
+.bio-aside li:last-child { border: none; }
+.bio-aside li strong { color: var(--ink); display: block; font-weight: 500; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.15rem; color: var(--bronze); }
+
+.timeline { list-style: none; margin-top: 1rem; }
+.timeline li {
+  position: relative;
+  padding-left: 2rem;
+  padding-bottom: 1.2rem;
+  border-left: 1px solid var(--rule);
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 0.6rem;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--bronze);
+}
+.timeline .year {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  color: var(--bronze);
+  font-weight: 600;
+}
+
+/* ===== Obra jurídica ===== */
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+.work-item {
+  background: #fffdf8;
+  border: 1px solid var(--rule);
+  padding: 1.4rem 1.5rem;
+  border-radius: 2px;
+}
+.work-item .type {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-bottom: 0.4rem;
+}
+.work-item h4 {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  color: var(--ink);
+  text-transform: none;
+  letter-spacing: 0;
+  margin-bottom: 0.5rem;
+  line-height: 1.35;
+}
+.work-item p { font-size: 0.88rem; color: var(--muted); margin: 0; }
+
+/* ===== Bloco QR ===== */
+.qr-section {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 3.5rem 2.5rem;
+  border-radius: 4px;
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.qr-section h2 { color: var(--paper); }
+.qr-section p { color: var(--moon); opacity: 0.85; font-size: 1rem; }
+.qr-section .code-hint {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  background: rgba(255,255,255,0.08);
+  padding: 1rem 1.2rem;
+  border-radius: 2px;
+  color: var(--moon);
+  line-height: 1.7;
+}
+.qr-section .code-hint span { color: var(--bronze-soft); }
+.qr-visual {
+  width: 160px;
+  height: 160px;
+  background:
+    repeating-linear-gradient(0deg, var(--paper) 0 8px, transparent 8px 16px),
+    repeating-linear-gradient(90deg, var(--paper) 0 8px, transparent 8px 16px);
+  border: 8px solid var(--paper);
+  position: relative;
+}
+.qr-visual::before, .qr-visual::after {
+  content: "";
+  position: absolute;
+  width: 36px; height: 36px;
+  border: 6px solid var(--ink);
+  background: var(--paper);
+}
+.qr-visual::before { top: 6px; left: 6px; }
+.qr-visual::after { top: 6px; right: 6px; }
+
+/* ===== Rodapé ===== */
+.site-footer {
+  margin-top: 4rem;
+  padding: 3rem 1.5rem 2rem;
+  border-top: 1px solid var(--rule);
+  background: var(--paper-deep);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+.site-footer h5 {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-bottom: 0.8rem;
+}
+.site-footer ul { list-style: none; }
+.site-footer li { padding: 0.2rem 0; }
+.site-footer a { color: var(--ink-soft); border: none; }
+.site-footer a:hover { color: var(--bronze); }
+.footer-copy {
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.78rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 760px) {
+  .nav { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--paper); padding: 1rem 1.5rem; border-bottom: 1px solid var(--rule); }
+  .nav.open { display: flex; }
+  .menu-toggle { display: block; }
+  .bio-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .qr-section { grid-template-columns: 1fr; text-align: center; }
+  .qr-visual { margin: 0 auto; }
+  .poem-card { padding: 1.6rem 1.4rem; }
+  .hero { padding: 3rem 1rem; }
+}
+
+/* ===== Acessibilidade ===== */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+:focus-visible {
+  outline: 2px solid var(--bronze);
+  outline-offset: 3px;
+}
+
+/* ===== Impressão ===== */
+@media print {
+  .site-header, .menu-toggle, .filters, .cta-group, .site-footer, .qr-section { display: none; }
+  body { background: white; font-size: 11pt; }
+  .section { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== CABEÇALHO ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#inicio" class="brand">
+      Quando Escrevo
+      <small>Erigutemberg Meneses</small>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#livro">O Livro</a>
+      <a href="#regimes">Três Regimes</a>
+      <a href="#antologia">Antologia</a>
+      <a href="#musica">Música</a>
+      <a href="#autor">O Autor</a>
+      <a href="#acervo">Acervo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="moon" aria-hidden="true"></div>
+    <p class="eyebrow">Estudo crítico e antologia</p>
+    <h1>Quando Escrevo</h1>
+    <p class="lede">A experiência humana transformada em poesia. Acervo digital do universo poético de Erigutemberg Meneses — sonetos, sonetilhos, cordilhos e verso livre.</p>
+    <p class="meta">Blumenau · 2026 · Edição crítica ampliada</p>
+    <div class="cta-group">
+      <a href="#antologia" class="btn solid">Explorar a antologia</a>
+      <a href="#musica" class="btn">Ouvir Sonetos em Bossa Nova</a>
+    </div>
+  </section>
+
+  <!-- ===== O LIVRO ===== -->
+  <section id="livro" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 01 — Apresentação</p>
+      <h2>O Livro</h2>
+      <p><em>Quando Escrevo</em> não é uma biografia nem uma autobiografia. É um <strong>estudo crítico da escrita</strong> de Erigutemberg Meneses, que reconhece três regimes formais — a contenção do soneto clássico, a contaminação do sonetilho/cordilho e a dispersão do verso livre — e uma quarta dimensão, ligada à circulação dos poemas entre línguas e meios de expressão.</p>
+    </div>
+
+    <p>A tese central: a poética de Meneses opera em três regimes formais complementares. A dimensão translinguística e transmidiática não substitui as formas anteriores — prolonga suas possibilidades de existência e recepção.</p>
+
+    <p>O volume expõe os textos antes de comentá-los. Cada antologia traz o poema integral, com fonte e data, seguido de nota crítica. A antologia se divide em três partes:</p>
+
+    <div class="regimes">
+      <article class="regime-card">
+        <span class="tag">Parte A</span>
+        <h3>Sonetos</h3>
+        <p>Os 16 sonetos do núcleo original, com leitura cerrada, métrica, esquema de rima e volta obrigatória.</p>
+        <p class="works">Portas da Solidão · Muitas Almas · Há Sempre Uma Mulher</p>
+      </article>
+      <article class="regime-card">
+        <span class="tag">Parte B</span>
+        <h3>Sonetilhos & Cordilhos</h3>
+        <p>Uma seleção de <em>Raptos Líricos — Sonetos</em> (2005). Fusão de cordel com sonetilho, em redondilha maior, estrofes em bloco único, rima consonante.</p>
+        <p class="works">Raptos Líricos — Sonetos (Nova Letra, 2005, 128 p.)</p>
+      </article>
+      <article class="regime-card">
+        <span class="tag">Parte C</span>
+        <h3>Verso Livre</h3>
+        <p>Quatro poemas representativos de <em>Rotas de Outono</em> (2020), com índice comentado do restante em apêndice.</p>
+        <p class="works">Rotas de Outono — antologia poética (Clube de Autores, 2020, 165 p.)</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== TRÊS REGIMES ===== -->
+  <section id="regimes" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 02 — Tese</p>
+      <h2>Os Três Regimes Formais</h2>
+      <p>A obra de Erigutemberg Meneses não é uma coleção de formas. É uma escolha ética sobre <em>quando conter, quando contaminar e quando soltar</em>.</p>
+    </div>
+
+    <div class="regimes">
+      <article class="regime-card">
+        <span class="tag">Contenção</span>
+        <h3>Soneto Clássico</h3>
+        <p><strong>Função:</strong> tornar o afeto verificável, contar cada passo. O soneto — catorze versos, esquema de rima, volta obrigatória — é um sistema em que cada passo pode ser contado, conferido, transgredido de modo controlado.</p>
+        <p class="works">Portas da Solidão (1996) · Muitas Almas · Há Sempre Uma Mulher</p>
+      </article>
+      <article class="regime-card">
+        <span class="tag">Contaminação</span>
+        <h3>Sonetilho / Cordilho</h3>
+        <p><strong>Função:</strong> misturar tradições, desestabilizar hierarquias. O cordilho não é um <em>fail-safe</em> — é um dispositivo de contaminação deliberada entre o clássico e o popular, o sul e o nordeste, o erudito e o oral.</p>
+        <p class="works">Raptos Líricos — Sonetos (2005)</p>
+      </article>
+      <article class="regime-card">
+        <span class="tag">Dispersão</span>
+        <h3>Verso Livre</h3>
+        <p><strong>Função:</strong> deixar o afeto respirar sem contagem. A dispersão recusa a verificação: o poema não quer ser conferido, quer ser sofrido.</p>
+        <p class="works">Rotas de Outono (2020)</p>
+      </article>
+    </div>
+
+    <blockquote style="margin-top:2.5rem; padding:1.5rem 2rem; border-left:3px solid var(--bronze); background:var(--paper-deep); font-style:italic; color:var(--ink-soft);">
+      "A hipótese deste livro é que a poesia de Meneses pratica uma <strong>lírica institucional</strong>: uma escrita que usa a forma fixa não como veículo de expressão, mas como dispositivo de contenção e verificação."
+    </blockquote>
+  </section>
+
+  <!-- ===== ANTOLOGIA ===== -->
+  <section id="antologia" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 03 — Antologia</p>
+      <h2>Poemas</h2>
+      <p>Os textos integrais, com fonte, data e nota crítica. Cada poema possui um identificador único, ligado ao QR Code impresso no volume. Os poemas cujo texto integral ainda não foi localizado são explicitamente marcados.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filtrar por regime formal">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="soneto">Sonetos</button>
+      <button class="filter-btn" data-filter="sonetilho">Sonetilhos / Cordilhos</button>
+      <button class="filter-btn" data-filter="livre">Verso Livre</button>
+    </div>
+
+    <div class="poem-list" id="poemList">
+
+      <!-- SONETO / exemplo real disponível -->
+      <article class="poem-card" data-regime="soneto">
+        <span class="poem-id">QE-S-016</span>
+        <p class="poem-regime">Soneto — Contenção</p>
+        <h3>Raptos Líricos</h3>
+        <p class="poem-source">In: <em>Raptos Líricos — Sonetos</em>, Nova Letra, 2005. Citação na dedicatória de <em>Quando Escrevo</em>.</p>
+        <div class="poem-body">Graças a Deus, bebendo a poesia,
+Eu vomitei o mundo numa pia
+E é náusea o que restou dentro de mim.
+Da vida o quanto dei, voltou em lixo,
+Mas fiz dos raptos líricos capricho
+E hoje sou feliz... Até que enfim.</div>
+        <div class="poem-note">
+          <strong>Nota crítica</strong>
+          O poema opera como metapoema do próprio volume: a poesia aparece como operação fisiológica de expulsão e reordenação do mundo. A rima toante (poesia / pia / mim / lixo / capricho / fim) ancora o afeto no corpo e o dissolve na forma fixa.
+        </div>
+      </article>
+
+      <!-- SONETOS — estruturais -->
+      <article class="poem-card" data-regime="soneto">
+        <span class="poem-id">QE-S-001</span>
+        <p class="poem-regime">Soneto — Contenção</p>
+        <h3>Portas da Solidão</h3>
+        <p class="poem-source">In: <em>Portas da Solidão</em>, Fundação Cultural de Blumenau, 1996.</p>
+        <div class="pending">
+          <span class="tag-status">Texto integral não localizado</span><br>
+          O poema será inserido após aprovação editorial da antologia. Critério de localização: exemplar impresso da 1ª edição (1996) ou arquivo digital conferido contra o original.
+        </div>
+      </article>
+
+      <article class="poem-card" data-regime="soneto">
+        <span class="poem-id">QE-S-002</span>
+        <p class="poem-regime">Soneto — Contenção</p>
+        <h3>Muitas Almas</h3>
+        <p class="poem-source">Ciclo de sonetos do autor. Referência na Introdução Crítica.</p>
+        <div class="pending">
+          <span class="tag-status">Texto integral não localizado</span><br>
+          Aguardando seleção definitiva e conferência contra original.
+        </div>
+      </article>
+
+      <article class="poem-card" data-regime="soneto">
+        <span class="poem-id">QE-S-003</span>
+        <p class="poem-regime">Soneto — Contenção</p>
+        <h3>Há Sempre Uma Mulher</h3>
+        <p class="poem-source">Ciclo de sonetos do autor. Referência na Introdução Crítica.</p>
+        <div class="pending">
+          <span class="tag-status">Texto integral não localizado</span><br>
+          Aguardando seleção definitiva e conferência contra original.
+        </div>
+      </article>
+
+      <!-- SONETILHO / CORDILHO -->
+      <article class="poem-card" data-regime="sonetilho">
+        <span class="poem-id">QE-C-001</span>
+        <p class="poem-regime">Sonetilho / Cordilho — Contaminação</p>
+        <h3>Cordilho I</h3>
+        <p class="poem-source">In: <em>Raptos Líricos — Sonetos</em>, Nova Letra, 2005.</p>
+        <div class="pending">
+          <span class="tag-status">Seleção editorial pendente</span><br>
+          Os sonetilhos e cordilhos da Parte B serão transcritos a partir do exemplar de 2005 (128 p.), em redondilha maior, com nota sobre a fusão cordel/sonetilho.
+        </div>
+      </article>
+
+      <article class="poem-card" data-regime="sonetilho">
+        <span class="poem-id">QE-C-002</span>
+        <p class="poem-regime">Sonetilho / Cordilho — Contaminação</p>
+        <h3>Cordilho II</h3>
+        <p class="poem-source">In: <em>Raptos Líricos — Sonetos</em>, Nova Letra, 2005.</p>
+        <div class="pending">
+          <span class="tag-status">Seleção editorial pendente</span><br>
+          Aguardando definição da amostra representativa.
+        </div>
+      </article>
+
+      <!-- VERSO LIVRE -->
+      <article class="poem-card" data-regime="livre">
+        <span class="poem-id">QE-V-001</span>
+        <p class="poem-regime">Verso Livre — Dispersão</p>
+        <h3>Poema de <em>Rotas de Outono</em></h3>
+        <p class="poem-source">In: <em>Rotas de Outono — antologia poética</em>, Clube de Autores, 2020, 165 p.</p>
+        <div class="pending">
+          <span class="tag-status">Seleção editorial pendente</span><br>
+          A Parte C apresentará quatro poemas representativos, com índice comentado do restante em apêndice.
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== MÚSICA ===== -->
+  <section id="musica" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 04 — Transmidiação</p>
+      <h2>Sonetos em Bossa Nova</h2>
+      <p>O projeto transpõe os sonetos para o universo musical. As gravações procuram preservar a integridade dos poemas — palavras, organização e identidade literária — enquanto a musicalidade implícita no verso encontra uma segunda forma de existência.</p>
+    </div>
+
+    <div class="music-grid">
+      <div class="music-card">
+        <span class="track-num">01</span>
+        <h4>O Território do Amor</h4>
+        <p class="en">Soneto · Bossa Nova</p>
+      </div>
+      <div class="music-card">
+        <span class="track-num">02</span>
+        <h4>Dois Corações Dentro de Nós</h4>
+        <p class="en">Soneto · Bossa Nova</p>
+      </div>
+      <div class="music-card">
+        <span class="track-num">03</span>
+        <h4>Barco de Papel</h4>
+        <p class="en">Soneto · Bossa Nova</p>
+      </div>
+      <div class="music-card">
+        <span class="track-num">04</span>
+        <h4>Mentira de Amor</h4>
+        <p class="en">Soneto · Bossa Nova</p>
+      </div>
+      <div class="music-card">
+        <span class="track-num">05</span>
+        <h4>Não Nasci para Ser Metade</h4>
+        <p class="en">Soneto · Bossa Nova</p>
+      </div>
+      <div class="music-card">
+        <span class="track-num">06</span>
+        <h4>À Mulher</h4>
+        <p class="en">Soneto · Bossa Nova</p>
+      </div>
+      <div class="music-card">
+        <span class="track-num">07</span>
+        <h4>Incêndio Sereno</h4>
+        <p class="en">Versão inglesa: <em>Endless Flame</em></p>
+      </div>
+    </div>
+
+    <p style="margin-top:2rem; font-size:0.95rem; color:var(--muted); font-style:italic;">
+      As gravações incorporam recursos de inteligência artificial na produção sonora, mas partem de criação literária anterior do próprio autor. O projeto contempla ainda um <em>songbook</em> com poemas, letras, cifras e orientações musicais.
+    </p>
+
+    <div style="margin-top:2rem; text-align:center;">
+      <a href="#" class="btn" aria-disabled="true" title="Playlist em preparação">Playlist em preparação</a>
+    </div>
+  </section>
+
+  <!-- ===== AUTOR ===== -->
+  <section id="autor" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 05 — Coordenada biográfica</p>
+      <h2>O Homem e o Poeta</h2>
+      <p>Uma coordenada, não uma explicação. A trajetória de José Erigutemberg Meneses de Lima atravessa economia, direito, literatura, música e pesquisa acadêmica.</p>
+    </div>
+
+    <div class="bio-grid">
+      <aside class="bio-aside">
+        <h4>Identificação</h4>
+        <ul>
+          <li><strong>Nome</strong>José Erigutemberg Meneses de Lima</li>
+          <li><strong>Nascimento</strong>Fortaleza, Ceará</li>
+          <li><strong>Atuação</strong>Blumenau, Santa Catarina</li>
+          <li><strong>Formação</strong>Ciências Econômicas e Direito (FURB)</li>
+          <li><strong>Profissão</strong>Advogado aposentado do Banco do Brasil</li>
+          <li><strong>ORCID</strong>0009-0009-5108-0585</li>
+          <li><strong>Plataformas</strong>Recanto das Letras · SSRN · Jusbrasil</li>
+        </ul>
+      </aside>
+
+      <div>
+        <p>Erigutemberg Meneses construiu em Blumenau o percurso profissional, intelectual e literário que marca sua trajetória. Conciliou duas áreas do conhecimento — Economia e Direito — que compartilham uma preocupação fundamental: compreender os sistemas que organizam a vida humana, suas estruturas, seus conflitos e suas consequências.</p>
+
+        <p>Na escrita, encontrou um território de continuidade entre a experiência profissional, a investigação intelectual e a expressão de sua própria humanidade. Sua produção percorre sonetos, crônicas, contos, romances, ensaios, estudos jurídicos, reflexões filosóficas, pesquisas interdisciplinares e composições musicais.</p>
+
+        <h4 style="margin-top:2rem;">Linha do tempo seletiva</h4>
+        <ul class="timeline">
+          <li><span class="year">1996</span> — <em>Portas da Solidão</em>, Fundação Cultural de Blumenau.</li>
+          <li><span class="year">2005</span> — <em>Raptos Líricos — Sonetos</em>, Nova Letra (128 p.).</li>
+          <li><span class="year">2011</span> — "Latim: Língua e Direito Vivos", Revista Jurídica da FURB, v. 15, n. 30, p. 84–110.</li>
+          <li><span class="year">2020</span> — <em>Rotas de Outono — antologia poética</em>, Clube de Autores (165 p.).</li>
+          <li><span class="year">2026</span> — <em>Quando Escrevo — estudo crítico e antologia</em>, Blumenau.</li>
+        </ul>
+
+        <h4 style="margin-top:2rem;">Obra ficcional e reflexiva</h4>
+        <p style="font-size:0.95rem;"><em>O Banquete dos Onze</em> · <em>Arquiteturas da Dúvida</em> · <em>Aos Pés Femininos</em> · <em>O Nó do Poço Seco</em> · <em>O Eclipse Perpétuo</em> · <em>Abrindo as Portas da Solidão</em> · <em>Padre Verdeixa</em> · <em>O Réu Fantasma: Justiça Neurocompatível e o Direito de Recomeçar</em>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OBRA JURÍDICA ===== -->
+  <section id="obra-juridica" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 06 — Outra margem</p>
+      <h2>Obra Jurídica e Acadêmica</h2>
+      <p>A mesma exigência ética que sustenta a poesia — sistemas que reconhecem e corrigem seus próprios erros — organiza a produção em neurodireito, falibilidade institucional e justiça neurocompatível.</p>
+    </div>
+
+    <div class="work-grid">
+      <div class="work-item">
+        <p class="type">Artigo · 2011</p>
+        <h4>Latim: Língua e Direito Vivos</h4>
+        <p>Revista Jurídica da FURB, v. 15, n. 30, p. 84–110.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">Livro · Ensaio</p>
+        <h4>A Tirania Constitucional</h4>
+        <p>Como a legalidade pode enfraquecer a democracia.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">Livro · Ensaio</p>
+        <h4>A Democracia e os Limites do Poder</h4>
+        <p>Contenção da maioria e proteção de direitos fundamentais.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">Livro · Ficção</p>
+        <h4>O Réu Fantasma</h4>
+        <p>Justiça neurocompatível e o direito de recomeçar.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">SSRN · Inglês</p>
+        <h4>Neurocompatible Justice</h4>
+        <p>An evidence-based institutional model for contemporary criminal policy.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">SSRN · Inglês</p>
+        <h4>The Invisible Entrenched Clause</h4>
+        <p>Structural dependency and the protection of the essential core of constitutional democracy.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">SSRN · Inglês</p>
+        <h4>Cognitive Architectures of Judicial Error</h4>
+        <p>From the triadic model of probatory contamination to institutional safeguards.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">SSRN · Inglês</p>
+        <h4>DNA and the Limits of Genetic Evidence</h4>
+        <p>Investigative tunnel vision and Brazilian jurisprudence on reasonable doubt.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">SSRN · Inglês</p>
+        <h4>State, Government, and Institutions</h4>
+        <p>The supremacy of the permanent framework in contemporary democracy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACERVO / QR ===== -->
+  <section id="acervo" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 07 — Acervo digital</p>
+      <h2>O QR Code no Livro</h2>
+      <p>Este site é o prolongamento digital de <em>Quando Escrevo</em>. Cada poema, cada soneto, cada sonetilho e cada faixa de <em>Sonetos em Bossa Nova</em> possui um identificador único, que corresponde ao QR Code impresso na página correspondente do volume.</p>
+    </div>
+
+    <div class="qr-section">
+      <div class="qr-visual" aria-hidden="true"></div>
+      <div>
+        <h2 style="font-size:1.6rem; margin-bottom:1rem;">Do impresso ao arquivo</h2>
+        <p>Ao apontar a câmera do celular para o QR Code de qualquer página do livro, o leitor é conduzido diretamente ao verbete correspondente neste acervo — com o texto integral, a nota crítica, a fonte e, quando disponível, o áudio e a partitura.</p>
+        <div class="code-hint">
+          <span>QE-S-001</span> → soneto, Parte A<br>
+          <span>QE-C-001</span> → sonetilho/cordilho, Parte B<br>
+          <span>QE-V-001</span> → verso livre, Parte C<br>
+          <span>QE-M-001</span> → faixa de Sonetos em Bossa Nova
+        </div>
+        <p style="margin-top:1.2rem; font-size:0.88rem; opacity:0.7;">Tecnologia usada com finalidade filológica — o próprio autor já recorre a QR Codes em seus livros impressos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REFERÊNCIAS ===== -->
+  <section id="referencias" class="section">
+    <div class="section-head">
+      <p class="kicker">§ 08 — Aparato</p>
+      <h2>Referências e Créditos</h2>
+    </div>
+    <div class="work-grid">
+      <div class="work-item">
+        <p class="type">Fonte primária</p>
+        <h4>MENESES, Erigutemberg</h4>
+        <p><em>Quando Escrevo: a experiência humana transformada em poesia — estudo crítico e antologia.</em> Blumenau, 2026. Edição crítica ampliada.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">Fonte primária</p>
+        <h4>MENESES, Erigutemberg</h4>
+        <p><em>Raptos Líricos — Sonetos.</em> Nova Letra, 2005. 128 p.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">Fonte primária</p>
+        <h4>MENESES, Erigutemberg</h4>
+        <p><em>Rotas de Outono — antologia poética.</em> Clube de Autores, 2020. 165 p.</p>
+      </div>
+      <div class="work-item">
+        <p class="type">Acervo digital</p>
+        <h4>ORCID</h4>
+        <p>0009-0009-5108-0585</p>
+      </div>
+    </div>
+
+    <p style="margin-top:2rem; font-size:0.85rem; color:var(--muted); font-style:italic;">
+      Princípio de honestidade documental: onde uma informação não foi localizada, este acervo diz <strong>"não localizado"</strong> e acrescenta o critério verificável que contaria como encontrado.
+    </p>
+  </section>
+
+</main>
+
+<!-- ===== RODAPÉ ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h5>Quando Escrevo</h5>
+      <p style="font-size:0.82rem;">Acervo digital oficial do estudo crítico e antologia de Erigutemberg Meneses. Blumenau, 2026.</p>
+    </div>
+    <div>
+      <h5>Navegação</h5>
+      <ul>
+        <li><a href="#livro">O Livro</a></li>
+        <li><a href="#regimes">Três Regimes</a></li>
+        <li><a href="#antologia">Antologia</a></li>
+        <li><a href="#musica">Música</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Acervo</h5>
+      <ul>
+        <li><a href="#autor">O Autor</a></li>
+        <li><a href="#obra-juridica">Obra Jurídica</a></li>
+        <li><a href="#acervo">QR Codes</a></li>
+        <li><a href="#referencias">Referências</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Identificadores</h5>
+      <ul>
+        <li>ORCID: 0009-0009-5108-0585</li>
+        <li>QE-S-001 a QE-S-016</li>
+        <li>QE-C-001 a QE-C-xxx</li>
+        <li>QE-V-001 a QE-V-004</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-copy">
+    © 2026 Erigutemberg Meneses. Todos os direitos reservados. Edição crítica ampliada — Blumenau, Santa Catarina.
+  </div>
+</footer>
+
+<script>
+/* ============================================
+   QUANDO ESCREVO — interações
+   ============================================ */
+
+// ---- Menu mobile ----
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+toggle?.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+});
+
+// ---- Filtro de poemas ----
+const filterButtons = document.querySelectorAll('.filter-btn');
+const poemCards = document.querySelectorAll('.poem-card');
+
+filterButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    poemCards.forEach(card => {
+      const show = filter === 'all' || card.dataset.regime === filter;
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+
+// ---- Destaque de seção ativa na navegação ----
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav a');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.id;
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+      });
+    }
+  });
+}, { rootMargin: '-30% 0px -60% 0px' });
+
+sections.forEach(s => observer.observe(s));
+
+// ---- Fecha menu ao clicar em link (mobile) ----
+navLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle?.setAttribute('aria-expanded', 'false');
+  });
+});
+</script>
+
+</body>
+</html>
